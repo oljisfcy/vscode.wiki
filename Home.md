@@ -7,3 +7,4 @@ This repo was created:
 * To show pull requests
 * To show issues
 * To show wiki's
+[Author](https://github.com/oljisfcy)
